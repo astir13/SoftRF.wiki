@@ -1,0 +1,1 @@
+Here you find updates to User manuals and firmware for your astir13/SoftRF_standalone.
