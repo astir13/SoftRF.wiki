@@ -57,3 +57,5 @@ The SoftRF contains a little OLED display with status information, mostly for de
 * middle middle: ”TX” and to the rigth ”772”: the number of transmitted packages, shall increase by 1 each second (roughly), when GNSS reception is working; if not incrementing, the GNSS reception might be bad (aircraft inside hangar, or GNSS antenna blocked)
 * lower left: ”BAT” and to the right ”4112mV” the internal battery voltage, is about 4160mV when fully charged and 2500mV when empty.
 * lower right: ”0” counting from ”0” to ”5” when in ”OFF” position before the SoftRF shuts down
+
+The same information can be seen over the WIFI connection to the SoftRF, i.e. when in flight. See the [Manual](https://github.com/astir13/SoftRF/blob/master/documents/usermanual/binaries/usermanual_1.3e_r1.pdf) for details.
