@@ -55,5 +55,5 @@ The SoftRF contains a little OLED display with status information, mostly for de
 * top right: ”PROTOCOL” and below ”L” for Legacy (= Flarm v6 compatible)
 * left middle: ”RX” and to the right ”0”: the number of received packages from other transmitters
 * middle middle: ”TX” and to the rigth ”772”: the number of transmitted packages, shall increase by 1 each second (roughly), when GNSS reception is working; if not incrementing, the GNSS reception might be bad (aircraft inside hangar, or GNSS antenna blocked)
-* lower left: ”BAT” and to the right ”4112mV” the internal battery voltage, is about 4160mV when fully charged;
+* lower left: ”BAT” and to the right ”4112mV” the internal battery voltage, is about 4160mV when fully charged and 2500mV when empty.
 * lower right: ”0” counting from ”0” to ”5” when in ”OFF” position before the SoftRF shuts down
