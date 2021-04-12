@@ -7,11 +7,13 @@
 * press the SoftRF Power button into position ”ON” and hold it there for 2 seconds, then release it to middle position,
 * observe the Flarm LED or a LED besides the SoftRF power switch turn on,
 
-## checking status
+## checking status in the cockpit
 
 * check that the SoftRF is having GNSS reception, the ”GPS” LED on the Flarm LED device shall be permanently green and on, as shown in Figure 3
 * check that the SoftRF is transmitting by e.g. checking that the LED marked ”TX” on the Flarm LED device is blinking green once per second, it is located just above the ”GPS” LED;
 * if other aircrafts are around, and their SoftRF (or compatible devices) are switched on, check that you receive their signal, shown on a connected XCSoar device or by observing that the ”RX” LED on the Flarm LED is blinking, it is located just above the ”TX” LED;
+
+you can also observe the little dipsplay in the SoftRF, description see below.
 
 ## In-flight switch OFF
 
@@ -45,3 +47,13 @@ The auto-shutoff function only happens when the GNSS measured speed is below 10k
 * for thee K6Bt, select ”OFF”,,
 * press OK
 
+## little display content
+The SoftRF contains a little OLED display with status information, mostly for debugging.
+![Display](https://github.com/astir13/SoftRF/blob/master/documents/usermanual/display.jpg)
+
+* top left: ”ID” and below the Device ID
+* top right: ”PROTOCOL” and below ”L” for Legacy (= Flarm v6 compatible)
+* left middle: ”RX” and to the right ”0”: the number of received packages from other transmitters
+* middle middle: ”TX” and to the rigth ”772”: the number of transmitted packages, shall increase by 1 each second (roughly), when GNSS reception is working; if not incrementing, the GNSS reception might be bad (aircraft inside hangar, or GNSS antenna blocked)
+* lower left: ”BAT” and to the right ”4112mV” the internal battery voltage, is about 4160mV when fully charged;
+* lower right: ”0” counting from ”0” to ”5” when in ”OFF” position before the SoftRF shuts down
