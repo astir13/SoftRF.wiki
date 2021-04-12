@@ -17,6 +17,12 @@
 
 To switch OFF your SoftRF in flight, i.e. because you get distracted by too many alerts during aero-tow or otherwise, just switch the SoftRF power switch into the ”OFF” position and leave it there. The SoftRF will shut down after 5 seconds.
 
+## In-flight Power Outage
+
+If the aircraft’s main power supply fails during flight, the SoftRF will continue to operate on power provided by the internal battery. The duration of operation depends highly on the charge in the battery, but should last at least for 60 minutes with an external Flarm LED supplied as well.
+
+So don't use the FlarmLED indicators as a sign for a well-operating internal power supply of the plane, you might very vell just be on the FLARM internal backup battery supplying only the FLARM and it's display.
+
 ## Switch OFF after flight (auto-power off)
 
 To switch off your SoftRF at the end of the flight:
